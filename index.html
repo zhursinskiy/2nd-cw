@@ -4,37 +4,41 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   <title>Frontend Mentor | Product preview card component</title>
-
 </head>
 
 <body class="min-h-screen flex justify-center items-center bg-orange-50">
-  <div class="container bg-white" style="width: 600px; height: 450px; border-radius: 10px; overflow: hidden;">
-    <div class="general flex">
-      <div class="left-image">
-        <img src="./images/image-product-desktop.jpg" style="width: 300px;">
+  <div class="bg-white lg:w-[600px] lg:h-[450px] rounded-xl overflow-hidden flex md:w-[400px] md:h-[1000px]">
+    <div class="general lg:flex lg:flex-row md:flex-col">
+      <div class="lg:w-full lg:h-[450px] md:w-full md:h-[400px] ">
+        <img src="./images/image-product-desktop.jpg" class="w-full h-full object-cover">
       </div>
-      <div class="right-text p-5 space-y-3">
-        <span class="uppercase tracking-widest text-gray-500">Perfume</span>
-        <h1 class="font-bold text-4xl mt-3">Gabrielle <br>Essence Eau <br> De Parfum</h1>
-        <p>
-          A floral, solar and voluptuous <br>interpretation composed by <br>Olivier Polge,
-          Perfumer-Creator <br>for the House of CHANEL.
+
+      <div class="w-1/2 p-5 flex flex-col justify-center space-y-3">
+        <span class="uppercase tracking-widest text-gray-500 text-sm">Perfume</span>
+        <h1 class="font-bold text-4xl text-start">
+          Gabrielle <br>Essence Eau <br>De Parfum
+        </h1>
+        <p class="text-gray-700 text-sm">
+          A floral, solar and voluptuous <br>interpretation composed by <br>Olivier Polge, Perfumer-Creator <br>for the
+          House of CHANEL.
         </p>
-        <div class="price flex items-center gap-5 mt-5">
+
+        <div class="flex items-center gap-5 mt-5">
           <h3 class="text-3xl text-green-700 font-bold">$149.99</h3>
           <span class="text-gray-500 text-xs line-through">$169.99</span>
         </div>
+
         <button
-          class="bg-green-700 text-white flex items-center justify-center gap-2 mt-6 rounded-md w-[250px] h-[40px]">
+          class="bg-green-700 text-white flex items-center justify-center gap-2 mt-6 rounded-md w-[250px] h-10 hover:bg-green-800">
           <img src="./images/icon-cart.svg" class="w-5">
           Add to Cart
         </button>
       </div>
     </div>
+
   </div>
 </body>
 
